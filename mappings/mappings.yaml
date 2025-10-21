@@ -1,0 +1,21 @@
+aws_config_to_frameworks:
+  IAM_PASSWORD_POLICY:
+    nist_csf: [PR.AC-1, PR.AC-6]
+    cis: ["04.1", "06.3"]
+  S3_BUCKET_PUBLIC_READ_PROHIBITED:
+    nist_csf: [PR.DS-1, PR.AC-4]
+    cis: ["03.4", "13.1"]
+  CLOUDWATCH_LOG_GROUP_ENCRYPTED:
+    nist_csf: [PR.DS-1, PR.DS-5]
+    cis: ["03.11"]
+
+cloudtrail_to_frameworks:
+  PutBucketAcl:
+    nist_csf: [PR.AC-4, PR.DS-1]
+    cis: ["03.4", "13.1"]
+  CreateUser:
+    nist_csf: [PR.AC-1]
+    cis: ["06.3"]
+  DeleteTrail:
+    nist_csf: [DE.AE-1, PR.PT-1]
+    cis: ["08.2"]

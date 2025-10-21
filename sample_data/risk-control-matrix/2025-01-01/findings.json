@@ -1,0 +1,24 @@
+[
+  {
+    "Type": "UnauthorizedAccess:EC2/SSHBruteForce",
+    "Severity": 5,
+    "Title": "SSH brute force detected",
+    "Resource": {
+      "ResourceType": "Instance",
+      "InstanceDetails": {
+        "InstanceId": "i-123"
+      }
+    }
+  },
+  {
+    "Type": "Recon:EC2/PortProbeUnprotectedPort",
+    "Severity": 3,
+    "Title": "Port probe",
+    "Resource": {
+      "ResourceType": "Instance",
+      "InstanceDetails": {
+        "InstanceId": "i-456"
+      }
+    }
+  }
+]

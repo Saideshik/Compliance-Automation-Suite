@@ -1,0 +1,16 @@
+[
+  {
+    "source": "AWS_CONFIG",
+    "control": "IAM_PASSWORD_POLICY",
+    "status": "COMPLIANT",
+    "nist": "PR.AC-1;PR.AC-6",
+    "cis": "04.1;06.3"
+  },
+  {
+    "source": "CLOUDTRAIL",
+    "control": "PutBucketAcl",
+    "status": "OBSERVED",
+    "nist": "PR.AC-4;PR.DS-1",
+    "cis": "03.4;13.1"
+  }
+]

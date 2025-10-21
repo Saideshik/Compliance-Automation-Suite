@@ -1,0 +1,3 @@
+finding_type,severity,title,iso_annex_a,remediation,resource
+UnauthorizedAccess:EC2/SSHBruteForce,5,SSH brute force detected,"A.5.15;A.8.16","Enforce key-based SSH, restrict SGs, use SSM Session Manager, enable fail2ban/EDR.","{\"ResourceType\": \"Instance\"}"
+Recon:EC2/PortProbeUnprotectedPort,3,Port probe,"A.5.15;A.8.16","Harden SGs/NACLs to least privilege; restrict exposure; consider WAF for apps.","{\"ResourceType\": \"Instance\"}"

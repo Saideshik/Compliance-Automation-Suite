@@ -1,0 +1,13 @@
+guardduty_to_iso:
+  UnauthorizedAccess:EC2/SSHBruteForce:
+    annex_a: ["A.5.15", "A.8.16"]
+    remediation: "Enforce key-based SSH, restrict SGs, use SSM Session Manager, enable fail2ban/EDR."
+  Recon:EC2/PortProbeUnprotectedPort:
+    annex_a: ["A.5.15", "A.8.16"]
+    remediation: "Harden SGs/NACLs to least privilege; restrict exposure; consider WAF for apps."
+  CryptoCurrency:EC2/BitcoinTool.B!DNS:
+    annex_a: ["A.5.10", "A.8.16"]
+    remediation: "Isolate host, block C2, rotate creds, perform forensic imaging and IOC sweep."
+  UnauthorizedAccess:IAMUser/ConsoleLogin:
+    annex_a: ["A.5.15", "A.8.30"]
+    remediation: "Enforce MFA, review access keys and policies, investigate source IP and geolocation."
